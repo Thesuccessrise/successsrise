@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Success Rise</title>
+  <style>
+    :root {
+      --accent: #ffcc00;
+      --bg: #0a0f1c;
+      --text: #f5f7fa;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; font-family: "Poppins", sans-serif; }
+    body { background:linear-gradient(180deg,#060a12,#0a0f1c); color:var(--text); min-height:100vh; }
+
+    /* Navbar */
+    nav { position:fixed; top:0; width:100%; background:rgba(10,15,28,0.95); display:flex; align-items:center; justify-content:space-between; padding:12px 40px; z-index:1000; }
+    .logo { font-size:20px; font-weight:bold; color:var(--accent); letter-spacing:1px; }
+    nav ul { list-style:none; display:flex; gap:25px; }
+    nav ul li a { color:#fff; text-decoration:none; font-weight:500; transition:0.3s; }
+    nav ul li a:hover { color:var(--accent); }
+
+    /* Section base */
+    section { padding:140px 20px 80px; min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+    h1 { font-size:46px; color:var(--accent); margin-bottom:15px; }
+    p { font-size:18px; max-width:800px; margin:0 auto 25px; opacity:0.9; line-height:1.6; }
+    .btns { display:flex; gap:20px; flex-wrap:wrap; justify-content:center; }
+    button, .btn-link {
+      padding:14px 28px;
+      border:none;
+      border-radius:30px;
+      background:var(--accent);
+      color:#000;
+      font-size:16px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+      text-decoration:none;
+    }
+    button:hover, .btn-link:hover { background:#ffd633; transform:translateY(-2px); }
+
+    /* Modal */
+    .modal { position:fixed; inset:0; display:none; align-items:center; justify-content:center; background:rgba(0,0,0,0.9); z-index:9999; padding:20px; }
+    .modal.open { display:flex; }
+    .modal-content { background:#000; border-radius:16px; padding:0; width:100%; max-width:720px; position:relative; box-shadow:0 20px 60px rgba(0,0,0,0.7); display:flex; flex-direction:column; }
+    .modal-content iframe { width:100%; height:400px; border:0; border-radius:16px 16px 0 0; }
+    .close { position:absolute; top:10px; right:15px; cursor:pointer; font-size:24px; font-weight:bold; color:#fff; background:none; border:none; }
+    .back-btn { background:var(--accent); color:#000; border:none; border-radius:0 0 16px 16px; padding:14px; font-weight:bold; cursor:pointer; transition:0.3s; }
+    .back-btn:hover { background:#ffd633; }
+
+    /* Why Us Cards */
+    .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:25px; margin-top:40px; width:100%; max-width:1100px; }
+    .card { background:#111827; border-radius:16px; padding:30px; box-shadow:0 8px 20px rgba(0,0,0,0.6); transition:0.3s; }
+    .card:hover { transform:translateY(-8px); background:#1a2238; }
+    .card h3 { color:var(--accent); margin-bottom:15px; font-size:22px; }
+    .card p { font-size:16px; line-height:1.5; opacity:0.95; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="logo">The Success Rise</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#whyus">Why Us?</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="https://rzp.io/rzp/7ABVoxmo" target="_blank">Enroll Now</a></li>
+  </ul>
+</nav>
+
+<!-- Hero Section -->
+<section id="home">
+  <h1>The Success Rise</h1>
+  <p>
+    Step into a World of Golden Opportunities. Discover the perfect environment to pursue your dreams at The Success Rise. 
+    Whether exploring career opportunities or starting your own business, we provide the guidance and resources you need 
+    to succeed. Build a thriving future surrounded by support, innovation, and endless possibilities.
+  </p>
+  <div class="btns">
+    <button id="startBtn">Start Your Journey</button>
+    <a href="https://rzp.io/rzp/7ABVoxmo" target="_blank" class="btn-link">Enroll Now</a>
+  </div>
+</section>
+
+<!-- Who We Are Section -->
+<section id="who">
+  <h1>Who We Are</h1>
+  <p>
+    <strong>The Success Rise: Where talent meets its true destiny.</strong><br><br>
+    At The Golden Rise, we believe in unlocking potential and shaping futures. 
+    As a leading corporate talent outsourcing company, we specialize in connecting 
+    talented professionals with opportunities that align with their career goals. 
+    Whether you are looking to excel in IT, Non-IT, core engineering, or management roles, 
+    we provide expert guidance to help you achieve your aspirations.
+  </p>
+  <p>
+    Our commitment to excellence, integrity, and innovation sets us apart. 
+    Alongside ethical recruitment practices, we offer comprehensive support 
+    for aspiring entrepreneurs, helping them turn their ideas into successful businesses. 
+    Whether you're pursuing a career or embarking on a business venture, 
+    The Golden Rise is your trusted partner in success.
+  </p>
+</section>
+
+<!-- Why Us Section -->
+<section id="whyus">
+  <h1>Why Us?</h1>
+  <div class="cards">
+    <div class="card">
+      <h3>Unmatched Recruitment</h3>
+      <p>
+        We excel in recruitment with a focus on excellence, innovation, and ethics. 
+        Join us to access unparalleled talent and opportunities while benefiting 
+        from our expertise in guiding businesses toward sustainable growth.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Transparent Opportunities</h3>
+      <p>
+        Our transparent approach ensures fairness and clarity, 
+        whether you're seeking a rewarding career or aiming to build a business 
+        that thrives on trust and integrity.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Ethical Practices</h3>
+      <p>
+        Integrity, transparency, and fairness are our core values. 
+        Beyond ethical recruitment, we empower entrepreneurs to create businesses 
+        founded on these principles, ensuring long-term success for all.
+      </p>
+    </div>
+  </div>
+</section>
+<!-- Contact Section -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact-container">
+    <div class="contact-card">
+      <h3>Address</h3>
+      <p>Noida Sector 6, C35<br>Uttar Pradesh, India</p>
+    </div>
+    <div class="contact-card">
+      <h3>Email</h3>
+      <p><a href="mailto:thesuccessrise@gmail.com">thesuccessrise@gmail.com</a></p>
+    </div>
+    <div class="contact-card">
+      <h3>Contact Number</h3>
+      <p><a href="tel:+918756090252">+91 8756090252</a></p>
+    </div>
+  </div>
+</section>
+
+<style>
+  #contact {
+    padding: 100px 20px;
+    text-align: center;
+    background: #0a0f1c;
+    color: #f5f7fa;
+  }
+  #contact h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #ffcc00;
+  }
+  .contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+  .contact-card {
+    background: #11182a;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    width: 280px;
+    transition: 0.3s;
+  }
+  .contact-card:hover {
+    transform: translateY(-5px);
+    background: #1a2238;
+  }
+  .contact-card h3 {
+    color: #ffcc00;
+    margin-bottom: 10px;
+    font-size: 22px;
+  }
+  .contact-card p, 
+  .contact-card a {
+    color: #f5f7fa;
+    font-size: 16px;
+    text-decoration: none;
+  }
+  .contact-card a:hover {
+    color: #ffd633;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .contact-container {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+</style>
+
+
+<!-- Modal for YouTube video -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <button class="close" onclick="closeModal()">✕</button>
+    <iframe id="introVideo" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    <button class="back-btn" onclick="closeModal()">⬅ Return Back</button>
+  </div>
+</div>
+
+<script>
+const startBtn = document.getElementById("startBtn");
+const modal = document.getElementById("modal");
+const video = document.getElementById("introVideo");
+
+startBtn.addEventListener("click", () => {
+  modal.classList.add("open");
+  video.src = "https://www.youtube.com/embed/xl2DncwaRNY?autoplay=1";
+});
+
+function closeModal() {
+  modal.classList.remove("open");
+  video.src = "";
+}
+
+// Close modal on Escape
+window.addEventListener("keydown", e => {
+  if(e.key === "Escape") closeModal();
+});
+</script>
+
+<!-- Recruitment Section -->
+<section id="recruitment">
+  <div class="recruit-container">
+    
+    <!-- Left Content -->
+    <div class="recruit-text">
+      <h2>Your Path to Success: <span>Recruitment Simplified</span></h2>
+      <p>
+        At <strong>The Success Rise</strong>, we redefine the recruitment experience by connecting talent with opportunities 
+        that foster growth and excellence. Our process is built on understanding, transparency, and precision, ensuring the perfect 
+        match between candidates and employers. From sourcing top-notch talent across industries to conducting detailed assessments, 
+        we leave no stone unturned to ensure quality and reliability.
+      </p>
+      <p>
+        We pride ourselves on our ethical approach, guiding individuals to career paths that align with their skills and aspirations 
+        while providing businesses with skilled professionals who drive success. Whether it’s IT, Non-IT, or specialized roles, 
+        our team ensures a smooth and efficient recruitment journey from start to finish.
+      </p>
+    </div>
+    
+    <!-- Right Scrollable Box -->
+    <div class="recruit-scroll">
+      <div class="scroll-content">
+        <div class="scroll-item">
+          <h3>Understanding Requirements</h3>
+          <p>The recruitment process begins by gathering detailed insights into the job roles and skill sets required by the hiring organization. This ensures a clear understanding of expectations and objectives.</p>
+        </div>
+        <div class="scroll-item">
+          <h3>Sourcing Talent</h3>
+          <p>Leveraging a wide network of job portals, referrals, and databases to identify potential candidates who meet the job criteria. The Success Rise ensures a diverse pool of talent is considered for every role.</p>
+        </div>
+        <div class="scroll-item">
+          <h3>Screening and Shortlisting</h3>
+          <p>Conducting thorough resume screenings and initial evaluations to shortlist candidates who match the role's qualifications, experience, and skill requirements.</p>
+        </div>
+        <div class="scroll-item">
+          <h3>Interviews and Assessments</h3>
+          <p>Arranging structured interviews and, if necessary, skill-based assessments to evaluate candidates on both technical expertise and soft skills.</p>
+        </div>
+        <div class="scroll-item">
+          <h3>Employer Collaboration</h3>
+          <p>Presenting the best-suited candidates to the employer and facilitating further rounds of discussions or interviews as required by the organization.</p>
+        </div>
+        <div class="scroll-item">
+          <h3>Final Selection and Offer</h3>
+          <p>Assisting the employer in making the final selection and ensuring that the chosen candidate receives a well-defined offer, including details about roles, responsibilities, and compensation.</p>
+        </div>
+        <div class="scroll-item">
+          <h3>Onboarding Support</h3>
+          <p>Providing support to ensure a seamless onboarding process for the selected candidate, making their transition into the new role smooth and effective.</p>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<!-- Styles -->
+<style>
+  #recruitment {
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #0a0f1c, #1e293b);
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+  }
+  .recruit-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+    align-items: flex-start;
+  }
+  .recruit-text {
+    flex: 1 1 50%;
+  }
+  .recruit-text h2 {
+    font-size: 2.4rem;
+    color: #ffcc00;
+    margin-bottom: 20px;
+  }
+  .recruit-text h2 span {
+    color: #ffd633;
+  }
+  .recruit-text p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    color: #e2e8f0;
+  }
+
+  /* Scroll Box */
+  .recruit-scroll {
+    flex: 1 1 45%;
+    max-height: 500px;
+    overflow-y: auto;
+    background: rgba(255,255,255,0.05);
+    border-radius: 14px;
+    padding: 25px;
+    scrollbar-width: thin;
+    scrollbar-color: #ffcc00 transparent;
+  }
+
+  /* Custom Scrollbar for Chrome */
+  .recruit-scroll::-webkit-scrollbar {
+    width: 8px;
+  }
+  .recruit-scroll::-webkit-scrollbar-thumb {
+    background-color: #ffcc00;
+    border-radius: 4px;
+  }
+
+  .scroll-item {
+    margin-bottom: 25px;
+  }
+  .scroll-item h3 {
+    font-size: 1.4rem;
+    color: #ffcc00;
+    margin-bottom: 8px;
+  }
+  .scroll-item p {
+    font-size: 0.95rem;
+    color: #d1d5db;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 900px) {
+    .recruit-container {
+      flex-direction: column;
+    }
+    .recruit-scroll {
+      width: 100%;
+      max-height: 350px;
+    }
+  }
+</style>
+<!-- Services Section -->
+<section id="services">
+  <div class="services-container">
+
+    <!-- Left Buttons -->
+    <div class="services-buttons">
+      <button class="tab-btn active" data-target="recruitment">Recruitment</button>
+      <button class="tab-btn" data-target="social">Social Optimization</button>
+      <button class="tab-btn" data-target="franchising">Franchising</button>
+      <button class="tab-btn" data-target="team">Team Management</button>
+      <button class="tab-btn" data-target="it">IT Analyst</button>
+      <button class="tab-btn" data-target="content">Content Writer</button>
+      <button class="tab-btn" data-target="startup">Startup Strategy</button>
+    </div>
+
+    <!-- Right Content -->
+    <div class="services-content">
+      <div class="tab-content active" id="recruitment">
+        <h2>Recruitment</h2>
+        <p>
+          At <strong>The Success Rise</strong>, we redefine the recruitment experience by connecting talent with opportunities 
+          that foster growth and excellence. From sourcing top-notch candidates to conducting detailed assessments, 
+          we ensure the perfect match between candidates and employers.
+        </p>
+      </div>
+
+      <div class="tab-content" id="social">
+        <h2>Social Optimization</h2>
+        <p>
+          Optimize your brand presence across platforms with strategies that increase engagement, reach, and digital impact. 
+          Our team crafts social media solutions that align with your growth goals.
+        </p>
+      </div>
+
+      <div class="tab-content" id="franchising">
+        <h2>Franchising</h2>
+        <p>
+          Expand your business footprint through ethical and structured franchising opportunities designed for sustainable growth. 
+          We help you create models that scale efficiently.
+        </p>
+      </div>
+
+      <div class="tab-content" id="team">
+        <h2>Team Management</h2>
+        <p>
+          Build, manage, and lead teams effectively with proven systems that enhance collaboration and productivity. 
+          Our approach ensures smoother workflows and stronger results.
+        </p>
+      </div>
+
+      <div class="tab-content" id="it">
+        <h2>IT Analyst</h2>
+        <p>
+          Leverage IT insights to streamline operations, identify bottlenecks, and integrate innovative solutions 
+          into your business for optimized performance.
+        </p>
+      </div>
+
+      <div class="tab-content" id="content">
+        <h2>Content Writer</h2>
+        <p>
+          Create impactful and engaging content that resonates with your audience, boosts visibility, 
+          and strengthens brand authority with professional writing services.
+        </p>
+      </div>
+
+      <div class="tab-content" id="startup">
+        <h2>Startup Strategy</h2>
+        <p>
+          Starting a business requires a clear plan and precise execution. 
+          At The Success Rise, we help entrepreneurs turn ideas into successful ventures. 
+          From refining business plans to scaling operations, our expertise ensures long-term success.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Styles -->
+<style>
+  #services {
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #0a0f1c, #1e293b);
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+  }
+
+  .services-container {
+    display: flex;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+  }
+
+  /* Left Buttons */
+  .services-buttons {
+    flex: 1 1 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .services-buttons .tab-btn {
+    background: rgba(255,255,255,0.05);
+    border: none;
+    padding: 14px 20px;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 1rem;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .services-buttons .tab-btn:hover {
+    background: rgba(255, 204, 0, 0.2);
+    transform: translateX(5px);
+  }
+
+  .services-buttons .tab-btn.active {
+    background: #ffcc00;
+    color: #000;
+    font-weight: bold;
+  }
+
+  /* Right Content */
+  .services-content {
+    flex: 3 1 600px;
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 16px;
+    min-height: 300px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  }
+
+  .tab-content {
+    display: none;
+    animation: fadeIn 0.5s ease-in-out;
+  }
+
+  .tab-content.active {
+    display: block;
+  }
+
+  .tab-content h2 {
+    font-size: 1.8rem;
+    color: #ffcc00;
+    margin-bottom: 15px;
+  }
+
+  .tab-content p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #e2e8f0;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+
+  @media (max-width: 900px) {
+    .services-container {
+      flex-direction: column;
+    }
+    .services-buttons {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .services-buttons .tab-btn {
+      flex: 1 1 45%;
+      text-align: center;
+    }
+  }
+</style>
+
+<!-- Script -->
+<script>
+  const buttons = document.querySelectorAll(".tab-btn");
+  const contents = document.querySelectorAll(".tab-content");
+
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      // remove active from all
+      buttons.forEach(b => b.classList.remove("active"));
+      contents.forEach(c => c.classList.remove("active"));
+
+      // add active to clicked
+      btn.classList.add("active");
+      document.getElementById(btn.dataset.target).classList.add("active");
+    });
+  });
+</script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Reviews Slider</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #0f172a, #1e293b); /* Dark gradient background */
+      color: #fff;
+    }
+
+    .reviews-section {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 40px 20px;
+      border-radius: 18px;
+      text-align: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .reviews-section h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #ffcc00;
+    }
+
+    .stars {
+      color: #FFD700;
+      font-size: 22px;
+      margin-bottom: 30px;
+    }
+
+    .slider {
+      display: flex;
+      width: calc(300px * 20); /* jitne reviews hain uske hisab se width */
+      animation: slide 40s linear infinite;
+    }
+
+    .review-box {
+      min-width: 300px;
+      max-width: 300px;
+      background: rgba(255, 255, 255, 0.1); /* transparent glass effect */
+      border-radius: 14px;
+      padding: 20px;
+      margin: 0 15px;
+      text-align: left;
+      box-shadow: 0px 4px 16px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .review-box:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .review-text {
+      font-size: 15px;
+      color: #f1f5f9;
+      line-height: 1.6;
+    }
+
+    .review-author {
+      margin-top: 12px;
+      font-weight: bold;
+      color: #ffcc00;
+    }
+
+    @keyframes slide {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="reviews-section">
+    <h2>Making the Web a Happier Place</h2>
+    <div class="stars">★★★★★ (5.0)</div>
+
+    <div class="slider">
+      <div class="review-box">
+        <div class="review-text">"Amazing service and very professional team. Highly recommended!"</div>
+        <div class="review-author">– Rahul Sharma</div>
+      </div>
+      <div class="review-box">
+        <div class="review-text">"The Success Rise helped me scale my business effectively."</div>
+        <div class="review-author">– Priya Mehta</div>
+      </div>
+      <div class="review-box">
+        <div class="review-text">"Transparent and ethical approach. Loved working with them."</div>
+        <div class="review-author">– Ankit Verma</div>
+      </div>
+      <div class="review-box">
+        <div class="review-text">"Their recruitment process is smooth and efficient."</div>
+        <div class="review-author">– Sneha Kapoor</div>
+      </div>
+      <div class="review-box">
+        <div class="review-text">"They truly understand business strategies and execution."</div>
+        <div class="review-author">– Karan Gupta</div>
+      </div>
+      <div class="review-box">
+        <div class="review-text">"Excellent support throughout my startup journey!"</div>
+        <div class="review-author">– Neha Joshi</div>
+      </div>
+      <div class="review-box">
+        <div class="review-text">"One of the best teams for social media optimization."</div>
+        <div class="review-author">– Manish Singh</div>
+      </div>
+      <div class="review-box">
+        <div class="review-text">"Their IT analyst team is knowledgeable and very helpful."</div>
+        <div class="review-author">– Divya Arora</div>
+      </div>
+      <div class="review-box">
+        <div class="review-text">"Content writing services are top-notch and impactful."</div>
+        <div class="review-author">– Arvind Kumar</div>
+      </div>
+      <div class="review-box">
+        <div class="review-text">"The best experience for recruitment and business growth."</div>
+        <div class="review-author">– Shalini Pandey</div>
+      </div>
+      <!-- Duplicate for infinite loop -->
+      <div class="review-box">
+        <div class="review-text">"Amazing service and very professional team. Highly recommended!"</div>
+        <div class="review-author">– Rahul Sharma</div>
+      </div>
+      <div class="review-box">
+        <div class="review-text">"The Success Rise helped me scale my business effectively."</div>
+        <div class="review-author">– Priya Mehta</div>
+      </div>
+    </div>
+  </div>
+<!-- FAQ Section -->
+<section id="faq" style="padding:80px 20px; background: linear-gradient(135deg,#0a0f1c,#141827); color:#f5f7fa; font-family:'Poppins',sans-serif;">
+  <div style="max-width:1100px; margin:0 auto; display:flex; gap:30px; align-items:flex-start; flex-wrap:wrap;">
+
+    <!-- Left: Logo + Help Badge -->
+    <div style="flex:0 0 220px; display:flex; flex-direction:column; align-items:flex-start; gap:18px;">
+            <div style="font-size:18px; font-weight:700; color:#ffcc00; line-height:1;">The Success Rise</div>
+          <div style="font-size:13px; color:#cbd5e1; margin-top:3px;">Connecting Ideas, Building Futures</div>
+        </div>
+      </div>
+
+      <!-- Small help badge with ? -->
+      <div style="display:flex; gap:10px; align-items:center;">
+        <div style="width:44px;height:44px;border-radius:10px;background:rgba(255,204,0,0.1);display:flex;align-items:center;justify-content:center;color:#ffcc00;font-weight:700;font-size:20px;box-shadow:0 6px 18px rgba(0,0,0,0.4);">
+          ?
+        </div>
+        <div style="color:#cbd5e1; font-size:14px;">
+          Have questions?<br><strong style="color:#fff;">We’re here to help.</strong>
+        </div>
+      </div>
+
+      <!-- Optional short note -->
+      <div style="background:rgba(255,255,255,0.03); padding:12px 14px; border-radius:10px; color:#d1d5db; font-size:14px;">
+        For more details, reach us at <a href="mailto:thesuccessrise@gmail.com" style="color:#ffd633; text-decoration:none;">thesuccessrise@gmail.com</a>
+      </div>
+    </div>
+
+    <!-- Right: FAQ Accordion -->
+    <div style="flex:1 1 620px; min-width:260px;">
+      <h2 style="font-size:28px; color:#ffcc00; margin:6px 0 18px;">Frequently Asked Questions</h2>
+      <p style="color:#cbd5e1; margin-bottom:20px;">Below are answers to common questions about our services and process.</p>
+
+      <div id="accordion" style="display:flex; flex-direction:column; gap:12px;">
+
+        <!-- FAQ Item -->
+        <details open class="faq-item" style="background:rgba(255,255,255,0.03); border-radius:12px; padding:16px; transition:all .28s ease;">
+          <summary style="cursor:pointer; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:12px; font-weight:600; color:#fff; font-size:16px;">
+            <span>What sets The Success Rise apart from other service providers?</span>
+            <span style="color:#ffd633; font-weight:700;">+</span>
+          </summary>
+          <div style="margin-top:12px; color:#d1d5db; line-height:1.7; font-size:15px;">
+            The Golden Rise combines ethical recruitment practices, tailored entrepreneur support and industry-specific expertise. We focus on transparency, long-term fit and measurable results — not short-term placements.
+          </div>
+        </details>
+
+        <details class="faq-item" style="background:rgba(255,255,255,0.03); border-radius:12px; padding:16px; transition:all .28s ease;">
+          <summary style="cursor:pointer; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:12px; font-weight:600; color:#fff; font-size:16px;">
+            <span>How does The Success Rise support entrepreneurs in their journey?</span>
+            <span style="color:#ffd633; font-weight:700;">+</span>
+          </summary>
+          <div style="margin-top:12px; color:#d1d5db; line-height:1.7; font-size:15px;">
+            We provide end-to-end support: refining business plans, validating markets, building growth strategies, helping with operations and connecting entrepreneurs to the right talent and partners for scaling.
+          </div>
+        </details>
+
+        <details class="faq-item" style="background:rgba(255,255,255,0.03); border-radius:12px; padding:16px; transition:all .28s ease;">
+          <summary style="cursor:pointer; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:12px; font-weight:600; color:#fff; font-size:16px;">
+            <span>What steps does The Success Rise take to ensure quality in recruitment?</span>
+            <span style="color:#ffd633; font-weight:700;">+</span>
+          </summary>
+          <div style="margin-top:12px; color:#d1d5db; line-height:1.7; font-size:15px;">
+            We follow a structured process: requirement analysis, targeted sourcing, screening, skills assessment, interview coordination and onboarding support — plus ongoing client feedback loops to maintain quality.
+          </div>
+        </details>
+
+        <!-- Add more FAQs quickly by copying the <details> block -->
+      </div>
+    </div>
+
+  </div>
+
+  <!-- small script to toggle + / - sign -->
+  <script>
+    document.querySelectorAll('#accordion details').forEach(detail => {
+      const sign = detail.querySelector('summary span[style*="color:#ffd633"]');
+      function refreshSign() {
+        if (detail.open) sign.textContent = '−'; else sign.textContent = '+';
+      }
+      // initial
+      refreshSign();
+      // on toggle
+      detail.addEventListener('toggle', refreshSign);
+      // keyboard accessibility: allow Enter/Space to open/close
+      detail.querySelector('summary').addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          detail.open = !detail.open;
+        }
+      });
+    });
+  </script>
+</section>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Golden Rise - Contact Us</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(180deg, #0a0f1c, #141c2f);
+      color: #f5f7fa;
+    }
+
+    .contact-section {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 40px;
+      border-radius: 14px;
+    }
+
+    .contact-header {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .contact-header h2 {
+      font-size: 28px;
+      margin: 0;
+      color: #ffcc00;
+    }
+
+    .contact-header p {
+      font-size: 16px;
+      color: #d1d5db;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .info-box {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      padding: 15px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      transition: all 0.3s ease;
+      background: rgba(255, 255, 255, 0.03); /* subtle overlay */
+    }
+
+    .info-box:hover {
+      background: rgba(255, 255, 255, 0.06);
+      transform: translateX(5px);
+    }
+
+    .info-icon {
+      font-size: 28px;
+      color: #ffcc00;
+      flex-shrink: 0;
+    }
+
+    .info-text h3 {
+      margin: 0 0 5px;
+      font-size: 18px;
+      color: #ffcc00;
+    }
+
+    .info-text p {
+      margin: 0;
+      font-size: 15px;
+      color: #d1d5db;
+      line-height: 1.5;
+    }
+
+    .info-text a {
+      color: #ffd633;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .info-text a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="contact-section">
+    <div class="contact-header">
+      <h2>Your Digital Journey Starts Here</h2>
+      <p>Let's get in touch! <br> Your information is safe with us. We guarantee 100% data security and do not use emails for spamming.</p>
+    </div>
+
+    <div class="contact-info">
+
+      <div class="info-box">
+        <div class="info-icon">📍</div>
+        <div class="info-text">
+          <h3>Address</h3>
+          <p>The Success Rise, 1st Floor C35,<br> Sector 6,<br> Noida, Uttar Pradesh 201301</p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <div class="info-icon">📧</div>
+        <div class="info-text">
+          <h3>Send Us an Email</h3>
+          <p>Our support team will get back to you within 24 hours during standard business hours.</p>
+          <p><a href="mailto:thesuccessrise@gmail.com">support@thesuccessrise@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <div class="info-icon">📞</div>
+        <div class="info-text">
+          <h3>Phone / Mobile</h3>
+          <p>Assistance Hours: Mon – Sat, 9 Am to 7 Pm</p>
+          <p><a href="tel:+918756090252">+91 87560 90252</a></p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+<!-- Footer Section -->
+<footer style="background: #0a0f1c; color: #d1d5db; padding: 20px 10%; text-align: center; font-family: 'Poppins', sans-serif;">
+  <p style="margin: 5px 0;">© 2024 - The Success Rise. All rights reserved.</p>
+  <div style="margin-top: 5px;">
+    <a href="#" style="color: #ffcc00; margin: 0 10px; text-decoration: none; font-weight: 500;">Terms of Use</a> |
+    <a href="#" style="color: #ffcc00; margin: 0 10px; text-decoration: none; font-weight: 500;">Privacy Policy</a>
+  </div>
+</footer>
+<canvas id="interactiveBG"></canvas>
+
+<script>
+const canvas = document.getElementById('interactiveBG');
+const ctx = canvas.getContext('2d');
+
+let width = canvas.width = window.innerWidth;
+let height = canvas.height = window.innerHeight;
+
+// Particle class
+class Particle {
+  constructor(x, y) {
+    this.x = x;
+    this.y = y;
+    this.size = Math.random() * 5 + 2;
+    this.speedX = (Math.random() - 0.5) * 2;
+    this.speedY = (Math.random() - 0.5) * 2;
+    this.opacity = 1;
+  }
+
+  update() {
+    this.x += this.speedX;
+    this.y += this.speedY;
+    this.opacity -= 0.02;
+  }
+
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(255, 204, 0, ${this.opacity})`;
+    ctx.fill();
+  }
+}
+
+let particles = [];
+
+// Mouse / Touch effect
+function spawnParticles(e) {
+  let x = e.clientX || (e.touches && e.touches[0].clientX);
+  let y = e.clientY || (e.touches && e.touches[0].clientY);
+
+  for (let i = 0; i < 5; i++) {
+    particles.push(new Particle(x, y));
+  }
+}
+
+// Animate particles
+function animate() {
+  ctx.fillStyle = 'rgba(10,15,28,0.3)'; // semi-transparent dark bg
+  ctx.fillRect(0, 0, width, height);
+
+  for (let i = 0; i < particles.length; i++) {
+    particles[i].update();
+    particles[i].draw();
+    if (particles[i].opacity <= 0) particles.splice(i, 1);
+  }
+
+  requestAnimationFrame(animate);
+}
+
+// Event listeners
+window.addEventListener('mousemove', spawnParticles);
+window.addEventListener('touchmove', spawnParticles);
+
+window.addEventListener('resize', () => {
+  width = canvas.width = window.innerWidth;
+  height = canvas.height = window.innerHeight;
+});
+
+animate();
+</script>
+
+<style>
+#interactiveBG {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* behind all content */
+}
+</style>
+
+
+</body>
+</html>
